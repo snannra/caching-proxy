@@ -86,11 +86,3 @@ pip install -e .
 ## Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
-
-## License
-
-MIT License - see LICENSE file for details
-
-## Author
-
-Your Name - [GitHub](https://github.com/yourusername)
